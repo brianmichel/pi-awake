@@ -2,6 +2,14 @@
   "name": "@brianmichel/pi-awake",
   "version": "0.1.0",
   "description": "Pi extension package that keeps macOS awake while pi is actively working.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brianmichel/pi-awake"
+  },
+  "homepage": "https://github.com/brianmichel/pi-awake#readme",
+  "bugs": {
+    "url": "https://github.com/brianmichel/pi-awake/issues"
+  },
   "type": "module",
   "keywords": ["pi-package", "pi-extension", "caffeinate", "macos"],
   "publishConfig": {
