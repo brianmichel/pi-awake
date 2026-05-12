@@ -1,0 +1,30 @@
+{
+  "name": "pi-awake",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pi extension package that keeps macOS awake while pi is actively working.",
+  "type": "module",
+  "keywords": ["pi-package", "pi-extension", "caffeinate", "macos"],
+  "files": [
+    "extensions",
+    "README.md",
+    "tsconfig.json"
+  ],
+  "scripts": {
+    "clean": "rm -f tsconfig.tsbuildinfo",
+    "check": "tsc --noEmit",
+    "build": "npm run check"
+  },
+  "devDependencies": {
+    "@types/node": "^24.8.1",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/pi-awake/index.ts"
+    ]
+  }
+}
