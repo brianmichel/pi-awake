@@ -54,6 +54,18 @@ or:
 npm run check
 ```
 
+## Test
+
+```bash
+mise run test
+```
+
+or:
+
+```bash
+npm test
+```
+
 ## Run in pi
 
 ### Load directly from this repo
